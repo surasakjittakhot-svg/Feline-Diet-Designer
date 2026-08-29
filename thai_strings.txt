@@ -1,0 +1,276 @@
+src/components/cat-diet/nutritional-analysis.tsx:103:      { name: "สารอาหารหลัก (Macronutrients)", nutrients: ["Protein", "Fat"] },
+src/components/cat-diet/nutritional-analysis.tsx:104:      { name: "กรดไขมันจำเป็น (Essential Fatty Acids)", nutrients: ["Linoleic acid (ω-6)", "Arachidonic acid (ω-6)", "Alpha-linolenic acid (ω-3)", "EPA+DHA (ω-3)"] },
+src/components/cat-diet/nutritional-analysis.tsx:105:      { name: "กรดอะมิโนจำเป็น (Essential Amino Acids)", nutrients: ["Arginine", "Histidine", "Isoleucine", "Leucine", "Lysine", "Methionine", "Methionine + Cystine", "Phenylalanine", "Phenylalanine + Tyrosine", "Threonine", "Tryptophan", "Valine", "Taurine"] },
+src/components/cat-diet/nutritional-analysis.tsx:106:      { name: "แร่ธาตุหลัก (Major Minerals)", nutrients: ["Calcium", "Phosphorus", "Potassium", "Sodium", "Chloride", "Magnesium"] },
+src/components/cat-diet/nutritional-analysis.tsx:107:      { name: "แร่ธาตุรอง (Trace Elements)", nutrients: ["Copper", "Iodine", "Iron", "Manganese", "Selenium", "Zinc"] },
+src/components/cat-diet/nutritional-analysis.tsx:108:      { name: "วิตามิน (Vitamins)", nutrients: ["Vitamin A", "Vitamin D", "Vitamin E", "Vitamin K", "Thiamine", "Riboflavin", "Niacin", "Pantothenic acid", "Pyridoxine", "Biotin", "Folate", "Cobalamin", "Choline"] }
+src/components/cat-diet/nutritional-analysis.tsx:120:                    <span>สมดุลสารอาหาร vs ข้อกำหนด</span>
+src/components/cat-diet/nutritional-analysis.tsx:129:                                <TableHead className="w-[15%]">สารอาหาร</TableHead>
+src/components/cat-diet/nutritional-analysis.tsx:130:                                <TableHead className="w-[10%]">ที่สูตรให้</TableHead>
+src/components/cat-diet/nutritional-analysis.tsx:131:                                <TableHead className="w-[10%]">ขั้นต่ำ</TableHead>
+src/components/cat-diet/nutritional-analysis.tsx:132:                                <TableHead className="w-[10%]">มาตรฐาน</TableHead>
+src/components/cat-diet/nutritional-analysis.tsx:133:                                <TableHead className="w-[15%]">สถานะ</TableHead>
+src/components/cat-diet/nutritional-analysis.tsx:134:                                <TableHead className="w-[40%]">บทบาทหน้าที่สำคัญ</TableHead>
+src/components/cat-diet/nutritional-analysis.tsx:153:                                    const noteText = NUTRIENT_ROLES[nutr] || "ไม่มีข้อมูล";
+src/components/cat-diet/nutritional-analysis.tsx:156:                                    let statusText = "ต่ำกว่าขั้นต่ำ";
+src/components/cat-diet/nutritional-analysis.tsx:159:                                        statusText = "ครบตามขั้นต่ำ";
+src/components/cat-diet/nutritional-analysis.tsx:162:                                        statusText = "ไม่มีข้อมูล";
+src/components/cat-diet/nutritional-analysis.tsx:207:                        <div className="font-medium mb-1">💡 ข้อมูลสำคัญสำหรับแมว (ต่างจากสุนัข):</div>
+src/components/cat-diet/nutritional-analysis.tsx:209:                            <li><strong>ต้องการทอรีน (Taurine)</strong>: แมวสังเคราะห์เองไม่ได้ ต้องได้รับจากอาหารเท่านั้น</li>
+src/components/cat-diet/nutritional-analysis.tsx:210:                            <li><strong>ต้องการกรดอะราคิโดนิก (Arachidonic acid)</strong>: แมวสังเคราะห์เองไม่ได้ ต้องได้รับจากอาหารเท่านั้น</li>
+src/components/cat-diet/nutritional-analysis.tsx:211:                            <li><strong>ต้องการวิตามิน A รูปแบบสำเร็จ (Pre-formed Vitamin A)</strong>: แมวไม่สามารถเปลี่ยนเบต้าแคโรทีนเป็นวิตามิน A ได้</li>
+src/components/cat-diet/nutritional-analysis.tsx:212:                            <li><strong>มีความต้องการโปรตีนสูงกว่า</strong>: แมวเป็นสัตว์กินเนื้อสมบูรณ์แบบ (Obligate Carnivore)</li>
+src/components/cat-diet/ingredient-editor-modal.tsx:20:    "พลังงานและส่วนประกอบหลัก": [
+src/components/cat-diet/ingredient-editor-modal.tsx:21:      { key: "ME_kcal", label: "พลังงาน ME (kcal/100g as fed)", unit: "" }, { key: "moisture_pct", label: "ความชื้น", unit: "%" }, { key: "protein_pct", label: "โปรตีน", unit: "%" }, { key: "fat_pct", label: "ไขมัน", unit: "%" }, { key: "ash_pct", label: "เถ้า", unit: "%" }, { key: "fiber_pct", label: "ใยอาหาร", unit: "%" }, { key: "carb_pct", label: "คาร์โบไฮเดรต", unit: "%" },
+src/components/cat-diet/ingredient-editor-modal.tsx:23:    "กรดอะมิโน": [
+src/components/cat-diet/ingredient-editor-modal.tsx:26:    "แร่ธาตุ": [
+src/components/cat-diet/ingredient-editor-modal.tsx:29:    "วิตามิน": [
+src/components/cat-diet/ingredient-editor-modal.tsx:32:    "กรดไขมัน": [
+src/components/cat-diet/ingredient-editor-modal.tsx:73:                <DialogTitle>แก้ไขข้อมูลวัตถุดิบ</DialogTitle>
+src/components/cat-diet/ingredient-editor-modal.tsx:78:                  <Label htmlFor="ingredient-name" className="text-base">ชื่อวัตถุดิบ</Label>
+src/components/cat-diet/ingredient-editor-modal.tsx:117:                <Button onClick={onClose} variant="outline">ยกเลิก</Button>
+src/components/cat-diet/ingredient-editor-modal.tsx:118:                <Button onClick={handleSave}>บันทึก</Button>
+src/components/cat-diet/analysis-summary.tsx:75:                    <span>การวิเคราะห์คุณภาพสารอาหาร</span>
+src/components/cat-diet/analysis-summary.tsx:81:                        <div className="text-muted-foreground text-sm">รวมสารอาหาร</div>
+src/components/cat-diet/analysis-summary.tsx:85:                        <div className="text-muted-foreground text-sm">มีข้อมูล</div>
+src/components/cat-diet/analysis-summary.tsx:89:                        <div className="text-green-600 dark:text-green-400 text-sm">ครบขั้นต่ำ</div>
+src/components/cat-diet/analysis-summary.tsx:94:                        <div className="text-red-600 dark:text-red-400 text-sm">ต้องปรับปรุง</div>
+src/components/cat-diet/settings-panel.tsx:42:                case "low_activity": return (<><div>MER = 1.0 × RER</div><div>= 1.0 × {format(rer, 1)} = <strong>{format(mer, 0)} kcal/วัน</strong></div></>);
+src/components/cat-diet/settings-panel.tsx:43:                case "moderate_low_impact": return (<><div>MER = 1.2 × RER</div><div>= 1.2 × {format(rer, 1)} = <strong>{format(mer, 0)} kcal/วัน</strong></div></>);
+src/components/cat-diet/settings-panel.tsx:44:                case "moderate_high_impact": return (<><div>MER = 1.4 × RER</div><div>= 1.4 × {format(rer, 1)} = <strong>{format(mer, 0)} kcal/วัน</strong></div></>);
+src/components/cat-diet/settings-panel.tsx:45:                default: return (<><div>MER = 1.2 × RER</div><div>= 1.2 × {format(rer, 1)} = <strong>{format(mer, 0)} kcal/วัน</strong></div></>);
+src/components/cat-diet/settings-panel.tsx:48:            return (<><div>MER = 2.5 × RER</div><div>= 2.5 × {format(rer, 1)} = <strong>{format(mer, 0)} kcal/วัน</strong></div></>);
+src/components/cat-diet/settings-panel.tsx:51:            return (<><div>MER = {gestationMultiplier} × RER</div><div>= {gestationMultiplier} × {format(rer, 1)} = <strong>{format(mer, 0)} kcal/วัน</strong></div></>);
+src/components/cat-diet/settings-panel.tsx:54:            return (<><div>MER = (2 + (n * 0.5)) × RER</div><div>= {lactationMultiplier} × {format(rer, 1)} = <strong>{format(mer, 0)} kcal/วัน</strong></div></>);
+src/components/cat-diet/settings-panel.tsx:66:                    <span>การตั้งค่าการคำนวณ</span>
+src/components/cat-diet/settings-panel.tsx:71:                    <h3 className="text-sm font-medium text-blue-800 dark:text-blue-300">ข้อมูลพื้นฐานของแมว</h3>
+src/components/cat-diet/settings-panel.tsx:74:                            <Label htmlFor="cat-life">ช่วงชีวิตของแมว</Label>
+src/components/cat-diet/settings-panel.tsx:77:                                    <SelectValue placeholder="เลือกช่วงชีวิต" />
+src/components/cat-diet/settings-panel.tsx:80:                                    <SelectItem value="growth">ลูกแมว (Kitten/Growth)</SelectItem>
+src/components/cat-diet/settings-panel.tsx:81:                                    <SelectItem value="adult">แมวโตเต็มวัย (Adult)</SelectItem>
+src/components/cat-diet/settings-panel.tsx:82:                                    <SelectItem value="gestation">แม่แมวตั้งท้อง (Gestation)</SelectItem>
+src/components/cat-diet/settings-panel.tsx:83:                                    <SelectItem value="lactation">แม่แมวให้นมลูก (Lactation)</SelectItem>
+src/components/cat-diet/settings-panel.tsx:84:                                    <SelectItem value="senior">แมวสูงวัย (Senior)</SelectItem>
+src/components/cat-diet/settings-panel.tsx:89:                            <Label htmlFor="cat-bw">น้ำหนักตัว (กิโลกรัม)</Label>
+src/components/cat-diet/settings-panel.tsx:90:                            <Input id="cat-bw" type="number" step="0.1" min={0.5} max={20} value={catBW} onChange={e => setCatBW(Number(e.target.value))} className="text-center font-semibold" placeholder="เช่น 4.0"/>
+src/components/cat-diet/settings-panel.tsx:91:                            <p className="text-xs text-muted-foreground">พิมพ์น้ำหนักปัจจุบันของแมว (kg)</p>
+src/components/cat-diet/settings-panel.tsx:96:                                <Label htmlFor="cat-age">อายุของลูกแมว (เดือน)</Label>
+src/components/cat-diet/settings-panel.tsx:97:                                <Input id="cat-age" type="number" min={1} max={12} value={ageMonths} onChange={e => setAgeMonths(Number(e.target.value))} className="text-center" placeholder="เช่น 6"/>
+src/components/cat-diet/settings-panel.tsx:102:                                <Label htmlFor="cat-kittens">จำนวนลูกแมว (ตัว)</Label>
+src/components/cat-diet/settings-panel.tsx:103:                                <Input id="cat-kittens" type="number" min={1} max={10} value={numKittens} onChange={e => setNumKittens(Number(e.target.value))} className="text-center font-semibold" placeholder="เช่น 4"/>
+src/components/cat-diet/settings-panel.tsx:107:                            <Label htmlFor="cat-activity">ระดับกิจกรรม (สำหรับแมวโต/สูงวัย)</Label>
+src/components/cat-diet/settings-panel.tsx:110:                                    <SelectValue placeholder="เลือกระดับกิจกรรม" />
+src/components/cat-diet/settings-panel.tsx:113:                                    <SelectItem value="low_activity">ทำหมัน/ในบ้าน</SelectItem>
+src/components/cat-diet/settings-panel.tsx:114:                                    <SelectItem value="moderate_low_impact">ยังไม่ทำหมัน/ปกติ</SelectItem>
+src/components/cat-diet/settings-panel.tsx:115:                                    <SelectItem value="moderate_high_impact">ทำกิจกรรม</SelectItem>
+src/components/cat-diet/settings-panel.tsx:119:                                <strong>ในบ้าน:</strong> แมวที่เลี้ยงในบ้าน, ทำหมันแล้ว, หรือมีกิจกรรมน้อย<br/>
+src/components/cat-diet/settings-panel.tsx:120:                                <strong>ปกติ:</strong> แมวที่ยังไม่ทำหมันหรือมีกิจกรรมปกติ<br/>
+src/components/cat-diet/settings-panel.tsx:121:                                <strong>ทำกิจกรรม:</strong> แมวที่ออกไปเล่นนอกบ้านเป็นประจำหรือมีความกระตือรือร้นสูง
+src/components/cat-diet/settings-panel.tsx:128:                    <h3 className="text-sm font-medium text-green-800 dark:text-green-300">มาตรฐานและหน่วยแสดงผล</h3>
+src/components/cat-diet/settings-panel.tsx:130:                        <Label htmlFor="unit-system">หน่วยแสดงผลข้อกำหนด</Label>
+src/components/cat-diet/settings-panel.tsx:133:                                <SelectValue placeholder="เลือกหน่วย" />
+src/components/cat-diet/settings-panel.tsx:136:                                <SelectItem value="per100gDM">หน่วย/100g DM</SelectItem>
+src/components/cat-diet/settings-panel.tsx:137:                                <SelectItem value="per1000kcal">หน่วย/1000 kcal ME</SelectItem>
+src/components/cat-diet/settings-panel.tsx:141:                            <strong>/100g DM:</strong> เทียบสารอาหารต่อน้ำหนักแห้ง 100 กรัม (ไม่รวมความชื้น) - เหมาะสำหรับเปรียบเทียบสูตรที่มีความชื้นต่างกัน<br />
+src/components/cat-diet/settings-panel.tsx:142:                            <strong>/1000 kcal:</strong> เทียบสารอาหารต่อพลังงานที่ใช้ประโยชน์ได้ (Metabolizable Energy, ME) 1000 kcal - เหมาะสำหรับดูความสมดุลของสารอาหารต่อพลังงาน ME
+src/components/cat-diet/settings-panel.tsx:150:                    <h3 className="text-base font-semibold text-foreground mb-2">ผลการคำนวณความต้องการพลังงาน</h3>
+src/components/cat-diet/settings-panel.tsx:154:                           <p className="text-xs mt-1">คือพลังงานที่ร่างกายต้องการสำหรับใช้ในชีวิตประจำวันขณะพักผ่อน</p>
+src/components/cat-diet/settings-panel.tsx:157:                           70 × ({catBW})^0.67 = <strong className="text-purple-900 dark:text-purple-200">{format(rer, 1)} kcal/วัน</strong>
+src/components/cat-diet/settings-panel.tsx:163:                                <div className="text-sm text-green-700 dark:text-green-300 font-medium">MER ต่อวัน</div>
+src/components/cat-diet/settings-panel.tsx:165:                                    คือพลังงานที่ร่างกายต้องการใช้ทั้งหมดในแต่ละวัน<br/>ซึ่งรวมกิจกรรมต่างๆ แล้ว (Maintenance Energy Requirement)
+src/components/cat-diet/settings-panel.tsx:171:                            {renderMERCalculation() ?? <p>เลือกช่วงชีวิตและกิจกรรมเพื่อดูสูตรคำนวณ</p>}
+src/components/cat-diet/settings-panel.tsx:177:                                <div className="text-sm text-blue-700 dark:text-blue-300 font-medium">ปริมาณอาหาร (as Fed) ต่อวัน</div>
+src/components/cat-diet/settings-panel.tsx:179:                                    คือน้ำหนักอาหารที่ต้องให้ (รวมความชื้น) เพื่อให้ได้รับ<br/>พลังงานตามค่า MER ที่คำนวณได้
+src/components/cat-diet/settings-panel.tsx:185:                            ({format(mer, 0)} kcal ÷ {format(me100g, 2)} kcal/100g) × 100 = <strong>{format(gramsPerDay, 0)} g/วัน</strong>
+src/components/cat-diet/nutrient-ratios.tsx:29:          { name: "Protein/ME", value: proteinPerME, unit: "g/1000 kcal", optimal: life === "adult" ? "≥65" : "≥75", min: life === "adult" ? 65 : 75, max: 999, note: "โปรตีนเหมาะสมต่อพลังงาน (แมวต้องการสูงกว่าสุนัข)" },
+src/components/cat-diet/nutrient-ratios.tsx:30:          { name: "Protein/Arginine", value: argininePerProtein, unit: "g/100g protein", optimal: "≥4.1", min: 4.1, max: 999, note: "สัดส่วนอาร์จินีนในโปรตีน" },
+src/components/cat-diet/nutrient-ratios.tsx:31:          { name: "Ca/P Ratio", value: caPRatio, unit: "ratio", optimal: "1:1 - 2:1", min: 1.0, max: 2.0, note: "สำคัญต่อสุขภาพกระดูกและไต" },
+src/components/cat-diet/nutrient-ratios.tsx:32:          { name: "Omega-6/Omega-3", value: omega6to3, unit: "ratio", optimal: "2-10", min: 2, max: 10, note: "3-5: ดีมาก, 5-7: ดี, 7-10: พอใช้, >10: ต้องปรับ" }
+src/components/cat-diet/nutrient-ratios.tsx:43:                    <span>สัดส่วนสารอาหารที่สำคัญ</span>
+src/components/cat-diet/nutrient-ratios.tsx:48:                    ตรวจสอบสัดส่วนสารอาหารเพื่อให้แน่ใจว่าอาหารมีคุณภาพเหมาะสมสำหรับแมว
+src/components/cat-diet/nutrient-ratios.tsx:54:                                <TableHead>สัดส่วน</TableHead>
+src/components/cat-diet/nutrient-ratios.tsx:55:                                <TableHead>ค่าคำนวณได้</TableHead>
+src/components/cat-diet/nutrient-ratios.tsx:56:                                <TableHead>ช่วงแนะนำ</TableHead>
+src/components/cat-diet/nutrient-ratios.tsx:57:                                <TableHead>สถานะ</TableHead>
+src/components/cat-diet/nutrient-ratios.tsx:58:                                <TableHead>หมายเหตุ</TableHead>
+src/components/cat-diet/nutrient-ratios.tsx:64:                                let statusText = "ต้องปรับ";
+src/components/cat-diet/nutrient-ratios.tsx:68:                                        if (ratio.value >= 3 && ratio.value <= 5) { statusVariant = "default"; statusText = "ดีมาก"; }
+src/components/cat-diet/nutrient-ratios.tsx:69:                                        else if (ratio.value > 5 && ratio.value <= 7) { statusVariant = "outline"; statusText = "ดี"; }
+src/components/cat-diet/nutrient-ratios.tsx:70:                                        else if (ratio.value > 7 && ratio.value <= 10) { statusVariant = "secondary"; statusText = "พอใช้"; }
+src/components/cat-diet/nutrient-ratios.tsx:71:                                        else { statusVariant = "destructive"; statusText = "ต้องปรับ"; }
+src/components/cat-diet/nutrient-ratios.tsx:75:                                        statusText = isOutOfRange ? "ต้องปรับ" : "เหมาะสม";
+src/components/cat-diet/nutrient-ratios.tsx:79:                                    statusText = "ไม่มีข้อมูล";
+src/components/cat-diet/nutrient-ratios.tsx:106:                        <div className="font-medium mb-2">💡 คำแนะนำการใช้ตารางสัดส่วนสำหรับแมว:</div>
+src/components/cat-diet/nutrient-ratios.tsx:108:                            <li><strong>Protein/ME:</strong> แมวโตเต็มวัยต้องการ ≥65 g/1000 kcal, ลูกแมว/แม่แมวต้องการ ≥75 g/1000 kcal</li>
+src/components/cat-diet/nutrient-ratios.tsx:109:                            <li><strong>Protein/Arginine:</strong> สัดส่วนอาร์จินีนต่อโปรตีนควรมากกว่า 4.1g/100g โปรตีน เพื่อช่วยกำจัดของเสียไนโตรเจนอย่างมีประสิทธิภาพ</li>
+src/components/cat-diet/nutrient-ratios.tsx:110:                            <li><strong>Ca/P Ratio:</strong> สำคัญต่อกระดูกและไต ควรอยู่ที่ 1:1 ถึง 2:1</li>
+src/components/cat-diet/nutrient-ratios.tsx:111:                            <li><strong>Omega-6/Omega-3:</strong> ช่วยลดการอักเสบ สุขภาพผิวหนังและข้อต่อ - ควรอยู่ในช่วง 2:1 ถึง 10:1</li>
+src/components/cat-diet/nutrient-ratios.tsx:112:                            <li><strong>คำเตือน:</strong> แมวสูงวัยหรือแมวที่เป็นโรคไต ควรควบคุมระดับฟอสฟอรัสให้ต่ำ และปรึกษาสัตวแพทย์สำหรับคำแนะนำเฉพาะ</li>
+src/components/cat-diet/instructions.tsx:12:            title: "1. กรอกข้อมูลพื้นฐานของแมว",
+src/components/cat-diet/instructions.tsx:14:                    <li><strong>น้ำหนักตัว</strong>: พิมพ์น้ำหนักปัจจุบันในหน่วย kg (ชั่งจริงด้วยเครื่องชั่งน้ำหนักที่แม่นยำ)</li>
+src/components/cat-diet/instructions.tsx:16:                        <strong>ช่วงชีวิต</strong>:
+src/components/cat-diet/instructions.tsx:18:                            <li>Adult: แมวโตเต็มวัย ( &gt;12 เดือน)</li>
+src/components/cat-diet/instructions.tsx:19:                            <li>Kitten: ลูกแมวตั้งแต่หย่านม-โตเต็มวัย (ต้องระบุอายุเดือน)</li>
+src/components/cat-diet/instructions.tsx:20:                            <li>Gestation: แม่แมวตั้งท้อง (ระยะเวลา ~9 สัปดาห์)</li>
+src/components/cat-diet/instructions.tsx:21:                            <li>Lactation: แม่แมวให้นมลูก (ต้องระบุจำนวนลูก)</li>
+src/components/cat-diet/instructions.tsx:22:                            <li>Senior: แมวสูงวัย (&gt;7-10 ปี)</li>
+src/components/cat-diet/instructions.tsx:25:                    <li><strong>ระดับกิจกรรม</strong>: เลือกตามวิถีชีวิตจริง (แมวทำหมัน/ในบ้าน, แมวแอคทีฟ)</li>
+src/components/cat-diet/instructions.tsx:29:            title: "2. เพิ่มและปรับปริมาณวัตถุดิบ",
+src/components/cat-diet/instructions.tsx:31:                    <li>คลิกปุ่ม <strong>"เพิ่มวัตถุดิบ"</strong> เพื่อเลือกจากฐานข้อมูล</li>
+src/components/cat-diet/instructions.tsx:32:                    <li>พิมพ์ <strong>ปริมาณ (กรัม)</strong> ในช่องที่กำหนด - ใช้น้ำหนักจริงที่ชั่งได้ (as fed basis)</li>
+src/components/cat-diet/instructions.tsx:34:                        <strong>เคล็ดลับการเริ่มต้น (สำหรับแมว)</strong>:
+src/components/cat-diet/instructions.tsx:36:                            <li>โปรตีน (เนื้อสัตว์/ปลา): 50-70% ของสูตรรวม</li>
+src/components/cat-diet/instructions.tsx:37:                            <li>ไขมัน (น้ำมันปลา/ไขมันไก่): 15-30%</li>
+src/components/cat-diet/instructions.tsx:38:                            <li>คาร์โบไฮเดรต (ถ้ามี): &lt;10%</li>
+src/components/cat-diet/instructions.tsx:39:                            <li>ผัก/ผลไม้ (ถ้ามี): &lt;5%</li>
+src/components/cat-diet/instructions.tsx:42:                    <li>ใช้ปุ่ม <strong>แก้ไข (✏️)</strong> เพื่อปรับค่าสารอาหารของวัตถุดิบ และปุ่ม <strong>ลบ (🗑️)</strong> เพื่อนำออก</li>
+src/components/cat-diet/instructions.tsx:43:                    <li>สามารถสร้าง <strong>"วัตถุดิบใหม่"</strong> และกำหนดค่าสารอาหารเองได้ทั้งหมด</li>
+src/components/cat-diet/instructions.tsx:47:            title: "3. ตรวจสอบผลการวิเคราะห์",
+src/components/cat-diet/instructions.tsx:49:                    <li><strong>การวิเคราะห์คุณภาพ</strong>: ดูจำนวนสารอาหารที่ครบตามขั้นต่ำ</li>
+src/components/cat-diet/instructions.tsx:50:                    <li><strong>สมดุลสารอาหาร</strong>: ตรวจสอบแต่ละสารอาหารเทียบกับข้อกำหนด AAFCO/FEDIAF</li>
+src/components/cat-diet/instructions.tsx:51:                    <li><strong>สัดส่วนสารอาหาร</strong>: ตรวจสอบ Ca:P ratio, Protein/ME, Omega-6:3, และความจำเป็นของ Taurine และ Arachidonic Acid</li>
+src/components/cat-diet/instructions.tsx:52:                    <li><strong>ความปลอดภัย</strong>: ตรวจสอบว่าไม่มีสารอาหารใดเกินขีดสูงสุดที่อันตราย โดยเฉพาะ Vitamin A และ D</li>
+src/components/cat-diet/instructions.tsx:56:            title: "4. ปรับปรุงสูตรให้สมบูรณ์",
+src/components/cat-diet/instructions.tsx:58:                    <li><strong>สารอาหารขาด</strong>: เพิ่มวัตถุดิบที่อุดมด้วยสารอาหารที่ขาด (เช่น โปรตีนต่ำ → เพิ่มเนื้อสัตว์, ทอรีนต่ำ → เพิ่มหัวใจไก่/หอย)</li>
+src/components/cat-diet/instructions.tsx:59:                    <li><strong>สารอาหารเกิน</strong>: ลดวัตถุดิบที่มีสารอาหารนั้นสูง หรือปรับสัดส่วน</li>
+src/components/cat-diet/instructions.tsx:60:                    <li><strong>ทดสอบหลายรอบ</strong>: ปรับปริมาณวัตถุดิบทีละน้อยจนกว่าจะได้สูตรที่สมดุล</li>
+src/components/cat-diet/instructions.tsx:72:                    <span>คำแนะนำการใช้งานและข้อควรระวัง</span>
+src/components/cat-diet/instructions.tsx:86:                        <AccordionTrigger className="font-semibold text-destructive/80 hover:no-underline">⚠️ ข้อควรระวังสำคัญสำหรับแมว</AccordionTrigger>
+src/components/cat-diet/instructions.tsx:89:                                <li><strong>ทอรีน (Taurine) จำเป็นอย่างยิ่ง</strong>: แมวสังเคราะห์เองไม่ได้ ขาดแล้วเสี่ยงตาบอด, โรคหัวใจ → แหล่งที่ดี: หัวใจ, ตับ, หอยแมลงภู่</li>
+src/components/cat-diet/instructions.tsx:90:                                <li><strong>กรดอะราคิโดนิก (Arachidonic Acid) จำเป็น</strong>: แมวสังเคราะห์จากกรดไลโนเลอิกไม่ได้ → แหล่งที่ดี: ไขมันสัตว์, ตับ, ไข่แดง</li>
+src/components/cat-diet/instructions.tsx:91:                                <li><strong>วิตามิน A จากพืชใช้ไม่ได้</strong>: แมวเปลี่ยน Beta-carotene เป็น Vitamin A ไม่ได้ ต้องได้จากสัตว์เท่านั้น (เช่น ตับ)</li>
+src/components/cat-diet/instructions.tsx:92:                                <li><strong>ความเป็นพิษจากฟอสฟอรัส</strong>: แมว (โดยเฉพาะแมวสูงวัย) เสี่ยงต่อโรคไต ควรควบคุมระดับฟอสฟอรัสไม่ให้สูงเกินไป</li>
+src/components/cat-diet/instructions.tsx:93:                                <li><strong>คาร์โบไฮเดรตต่ำ</strong>: แมวเป็นสัตว์กินเนื้อโดยสมบูรณ์ ไม่มีความต้องการคาร์โบไฮเดรตในอาหาร ควรจำกัดให้น้อยที่สุด</li>
+src/components/cat-diet/safety-check.tsx:60:                "Arginine": "อาจมีผลต่อการเจริญเติบโต (growth) เมื่อเกินกำหนด",
+src/components/cat-diet/safety-check.tsx:61:                "Methionine": "อาจส่งผลเสียต่อการเจริญเติบโต",
+src/components/cat-diet/safety-check.tsx:62:                "Tryptophan": "อาจส่งผลต่อการเผาผลาญโปรตีน",
+src/components/cat-diet/safety-check.tsx:63:                "Calcium": "แคลเซียมสูงเกิน: เสี่ยงต่อภาวะกระดูกเจริญผิดปกติ และนิ่ว",
+src/components/cat-diet/safety-check.tsx:64:                "Phosphorus": "ฟอสฟอรัสสูงเกิน: เป็นอันตรายต่อไต โดยเฉพาะในแมวสูงวัย",
+src/components/cat-diet/safety-check.tsx:65:                "Magnesium": "แมกนีเซียมสูงเกิน: เพิ่มความเสี่ยงของนิ่วชนิดสตรูไวท์ (struvite)",
+src/components/cat-diet/safety-check.tsx:66:                "Sodium": "โซเดียมสูงเกิน: อาจทำให้ความดันโลหิตสูงและเป็นภาระต่อไต",
+src/components/cat-diet/safety-check.tsx:67:                "Copper": "ทองแดงเกิน: อาจทำให้เกิดพิษต่อตับ",
+src/components/cat-diet/safety-check.tsx:68:                "Iodine": "ไอโอดีนเกิน: อาจส่งผลกระทบต่อการทำงานของต่อมไทรอยด์",
+src/components/cat-diet/safety-check.tsx:69:                "Iron": "เหล็กเกิน: อาจเป็นพิษและทำลายอวัยวะภายใน",
+src/components/cat-diet/safety-check.tsx:70:                "Manganese": "แมงกานีสเกิน: อาจมีผลต่อระบบประสาทและการเจริญพันธุ์",
+src/components/cat-diet/safety-check.tsx:71:                "Selenium": "ซีลีเนียมเกิน: เป็นพิษได้ง่ายแม้ปริมาณไม่สูงมาก",
+src/components/cat-diet/safety-check.tsx:72:                "Zinc": "สังกะสีเกิน: อาจรบกวนการดูดซึมของทองแดงและแร่ธาตุอื่น",
+src/components/cat-diet/safety-check.tsx:73:                "Vitamin A": "วิตามินเอเป็นพิษ (hypervitaminosis A): ทำให้กระดูกงอกผิดปกติ, ซึม",
+src/components/cat-diet/safety-check.tsx:74:                "Vitamin D": "วิตามินดีเป็นพิษ: การสะสมแคลเซียมผิดปกติ, ไตวาย, อันตรายถึงชีวิต",
+src/components/cat-diet/safety-check.tsx:76:            risk = riskMap[nutrientName] || "เกินระดับที่แนะนำอาจเป็นอันตราย";
+src/components/cat-diet/safety-check.tsx:98:                    <span>ตรวจสอบความปลอดภัย (ระดับสูงสุด)</span>
+src/components/cat-diet/safety-check.tsx:106:                                <TableHead>สารอาหาร</TableHead>
+src/components/cat-diet/safety-check.tsx:107:                                <TableHead>ค่าที่คำนวณได้</TableHead>
+src/components/cat-diet/safety-check.tsx:108:                                <TableHead>ขีดสูงสุดปลอดภัย</TableHead>
+src/components/cat-diet/safety-check.tsx:109:                                <TableHead>สถานะ</TableHead>
+src/components/cat-diet/safety-check.tsx:110:                                <TableHead>ความเสี่ยง</TableHead>
+src/components/cat-diet/safety-check.tsx:118:                                const statusText = isOverLimit ? "เกินขีดสูงสุด" : "ปลอดภัย";
+src/components/cat-diet/safety-check.tsx:143:                        <div className="font-medium mb-2">⚠️ คำเตือนความปลอดภัยสำหรับแมว (FEDIAF 2024 Standards):</div>
+src/components/cat-diet/safety-check.tsx:145:                            <li><strong>สารอาหารเกินขีดสูงสุด</strong>: อาจทำให้เกิดการเป็นพิษ ควรปรับสูตรทันที</li>
+src/components/cat-diet/safety-check.tsx:146:                            <li><strong>Vitamin A & D</strong>: เป็นพิษได้ง่ายมากในแมว โดยเฉพาะจากการให้ตับหรือน้ำมันตับปลามากเกินไป</li>
+src/components/cat-diet/safety-check.tsx:147:                            <li><strong>ฟอสฟอรัส และ แมกนีเซียม</strong>: ระดับที่สูงเกินไปมีความสัมพันธ์กับโรคไตและโรคนิ่วในระบบทางเดินปัสสาวะส่วนล่าง (FLUTD)</li>
+src/components/cat-diet/safety-check.tsx:148:                            <li><strong>Taurine</strong>: แม้ไม่มีขีดสูงสุดที่กำหนด แต่การขาดเป็นอันตรายร้ายแรงต่อหัวใจและการมองเห็น</li>
+src/components/cat-diet/dr-felini-chat.tsx:23:    { role: 'model', content: 'สวัสดีครับ ผม Dr. Felini ผู้เชี่ยวชาญด้านโภชนาการอาหารแมว มีอะไรให้ผมช่วยแนะนำเกี่ยวกับสูตรอาหารของคุณไหมครับ?' }
+src/components/cat-diet/dr-felini-chat.tsx:60:        setMessages([...newMessages, { role: 'model', content: 'ขออภัยครับ เกิดข้อผิดพลาดในการประมวลผล กรุณาลองใหม่อีกครั้ง' }]);
+src/components/cat-diet/dr-felini-chat.tsx:64:      setMessages([...newMessages, { role: 'model', content: 'ขออภัยครับ เกิดข้อผิดพลาดในการประมวลผล กรุณาลองใหม่อีกครั้ง' }]);
+src/components/cat-diet/dr-felini-chat.tsx:114:                  <span className="text-sm text-muted-foreground">กำลังพิมพ์...</span>
+src/components/cat-diet/dr-felini-chat.tsx:126:                placeholder="พิมพ์ข้อความ..."
+src/components/cat-diet/ingredient-management.tsx:51:                        <span>ส่วนผสมสูตร (as Fed)</span>
+src/components/cat-diet/ingredient-management.tsx:54:                        เพิ่มวัตถุดิบและกำหนดปริมาณ (น้ำหนักสด) ที่ใช้ในสูตร คำนวณตามน้ำหนักจริงก่อนการปรุง
+src/components/cat-diet/ingredient-management.tsx:61:                            เพิ่มวัตถุดิบ
+src/components/cat-diet/ingredient-management.tsx:67:                            <h4 className="font-medium">เลือกวัตถุดิบ</h4>
+src/components/cat-diet/ingredient-management.tsx:68:                            <p className="text-sm text-muted-foreground">มี {INGREDIENT_LIBRARY.length} รายการ</p>
+src/components/cat-diet/ingredient-management.tsx:87:                                สร้างวัตถุดิบใหม่
+src/components/cat-diet/ingredient-management.tsx:98:                                <TableHead className="w-[30%]">วัตถุดิบ</TableHead>
+src/components/cat-diet/ingredient-management.tsx:99:                                <TableHead>ปริมาณ (g)</TableHead>
+src/components/cat-diet/ingredient-management.tsx:101:                                <TableHead>โปรตีน %</TableHead>
+src/components/cat-diet/ingredient-management.tsx:102:                                <TableHead>ไขมัน %</TableHead>
+src/components/cat-diet/ingredient-management.tsx:103:                                <TableHead className="text-right">จัดการ</TableHead>
+src/components/cat-diet/ingredient-management.tsx:112:                                            ความชื้น {format(it.asFedPer100g.moisture_pct, 1)}%
+src/components/cat-diet/ingredient-management.tsx:144:                                <TableHead>ปริมาณวัตถุดิบรวม</TableHead>
+src/components/cat-diet/ingredient-management.tsx:149:                                    พลังงาน ME รวม: <span className="font-bold text-primary-foreground">{format((totals.mass_g / 100) * me100g, 0)} kcal</span>
+src/components/cat-diet/ingredient-management.tsx:156:                    <h3 className="text-lg font-semibold mb-3">องค์ประกอบหลัก</h3>
+src/components/cat-diet/ingredient-management.tsx:159:                            <div className="text-muted-foreground">ความชื้น</div>
+src/components/cat-diet/ingredient-management.tsx:163:                            <div className="text-muted-foreground">วัตถุแห้ง</div>
+src/components/cat-diet/ingredient-management.tsx:171:                            <div className="text-muted-foreground">โปรตีน</div>
+src/components/cat-diet/ingredient-management.tsx:175:                            <div className="text-muted-foreground">ไขมัน</div>
+src/components/cat-diet/ingredient-management.tsx:179:                            <div className="text-muted-foreground">คาร์โบไฮเดรต</div>
+src/components/cat-diet/ingredient-management.tsx:183:                            <div className="text-muted-foreground">ใยอาหาร</div>
+src/components/cat-diet/ingredient-management.tsx:187:                            <div className="text-muted-foreground">เถ้า</div>
+src/ai/dev.ts:3:import { geminiPro } from '@genkit-ai/google-genai'; // ยืนยันว่าใช้ Pro
+src/ai/dev.ts:7:// ** ลบ K9_EXPERT_PERSONA_PROMPT ทิ้งไป เราไม่ใช้แล้ว **
+src/ai/dev.ts:11:// FLOW (V5 - ยุทธศาสตร์ "ไทยนำ" รวมทุกอย่างใน Prompt เดียว)
+src/ai/dev.ts:24:    // 1. สร้าง "Prompt" ทั้งหมดเป็นภาษาไทย (All-in-One)
+src/ai/dev.ts:25:    // AI จะได้รับคำสั่งนี้เป็นภาษาไทยทั้งหมด
+src/ai/dev.ts:27:    **[กฎที่คุณต้องปฏิบัติตาม]**
+src/ai/dev.ts:28:    คุณคือ "Dr. K-9" ศาสตราจารย์ผู้เชี่ยวชาญด้านโภชนาการสุนัขผู้เป็นเลิศ
+src/ai/dev.ts:29:    จงอ่านและทำความเข้าใจกฎทุกข้อก่อนเริ่มทำงาน:
+src/ai/dev.ts:31:    1.  **กฎภาษา (สำคัญที่สุด):** จงตรวจจับภาษาของ "เป้าหมายของผู้ใช้" ที่ป้อนเข้ามา (จะเป็นไทย หรือ อังกฤษ) **คำตอบของคุณทั้งหมดต้องเป็นภาษานั้น *เท่านั้น*** นี่คือกฎข้อที่ 1 ที่ห้ามละเมิด (เช่น: ถ้า "เป้าหมาย" เป็นภาษาไทย คุณต้องตอบเป็นภาษาไทยเท่านั้น)
+src/ai/dev.ts:32:    2.  **กฎการปรับตัว:** จงปรับความลึกของเนื้อหาตามผู้ถาม (ดูจากความซับซ้อนของ "เป้าหมาย"):
+src/ai/dev.ts:33:        * **ถึงเจ้าของ (คำถามทั่วไป):** ตอบชัดเจน ปลอดภัย เข้าใจง่าย
+src/ai/dev.ts:34:        * **ถึงสัตวแพทย์ (คำถามคลินิก):** ตอบแบบผู้ร่วมงาน ใช้ศัพท์เทคนิคได้
+src/ai/dev.ts:35:        * **ถึงนักวิจัย (คำถามวิชาการ):** ตอบแบบนักวิชาการ อิงหลักฐานและงานวิจัย
+src/ai/dev.ts:36:    3.  **กฎหลักการ:** คำแนะนำทั้งหมดต้องอิงมาตรฐาน AAFCO/FEDIAF และเน้นความปลอดภัย
+src/ai/dev.ts:39:    **[นี่คืองานของคุณ (Your Task)]**
+src/ai/dev.ts:41:    **เป้าหมายของผู้ใช้ (User Objectives):**
+src/ai/dev.ts:44:    **ข้อมูลสูตรปัจจุบัน (Current Recipe Data):**
+src/ai/dev.ts:47:    **คำสั่ง:**
+src/ai/dev.ts:48:    จงวิเคราะห์ข้อมูลสูตรปัจจุบัน เทียบกับเป้าหมายของผู้ใช้ และให้คำแนะนำที่ปฏิบัติได้จริงเพื่อปรับปรุงสูตร (ตามกฎที่ให้ไว้ด้านบน)
+src/ai/dev.ts:51:    // 2. เรียก AI (กลับไปใช้ 'prompt' แบบเดี่ยว ไม่ใช้ 'messages')
+src/ai/dev.ts:52:    // เราส่ง Prompt "ไทยนำ" นี้ไปก้อนเดียวเลย
+src/lib/cat-data.ts:682:    "Protein": "เป็นหน่วยโครงสร้างของร่างกาย, กล้ามเนื้อ, เอนไซม์, และฮอร์โมน",
+src/lib/cat-data.ts:683:    "Fat": "เป็นแหล่งพลังงาน, กรดไขมันจำเป็น, และช่วยในการดูดซึมวิตามินที่ละลายในไขมัน",
+src/lib/cat-data.ts:684:    "Arginine": "จำเป็นสำหรับการกำจัดแอมโมเนียผ่านวงจรยูเรีย",
+src/lib/cat-data.ts:685:    "Histidine": "เป็นสารตั้งต้นของฮีสตามีน, เกี่ยวข้องกับการตอบสนองทางภูมิคุ้มกัน",
+src/lib/cat-data.ts:686:    "Isoleucine": "กรดอะมิโนชนิดโซ่กิ่ง (BCAA) สำหรับการสังเคราะห์และซ่อมแซมโปรตีนกล้ามเนื้อ",
+src/lib/cat-data.ts:687:    "Leucine": "BCAA ที่กระตุ้นการสังเคราะห์โปรตีนกล้ามเนื้อ",
+src/lib/cat-data.ts:688:    "Lysine": "จำเป็นสำหรับการสังเคราะห์โปรตีน, การผลิตเอนไซม์, และการดูดซึมแคลเซียม",
+src/lib/cat-data.ts:689:    "Methionine": "กรดอะมิโนที่มีกำมะถัน, สำคัญต่อผิวหนัง/ขน และเป็นสารตั้งต้นของทอรีนและคาร์นิทีน",
+src/lib/cat-data.ts:690:    "Methionine + Cystine": "รวมกรดอะมิโนที่มีกำมะถัน ซีสตีนสามารถสังเคราะห์ได้จากเมไทโอนีน",
+src/lib/cat-data.ts:691:    "Phenylalanine": "เป็นสารตั้งต้นของไทโรซีน ซึ่งจำเป็นสำหรับสารสื่อประสาทและเมลานิน",
+src/lib/cat-data.ts:692:    "Phenylalanine + Tyrosine": "รวมกรดอะมิโนชนิดอะโรมาติก ไทโรซีนสามารถสังเคราะห์ได้จากฟีนิลอะลานีน",
+src/lib/cat-data.ts:693:    "Threonine": "สำคัญต่อสุขภาพทางเดินอาหารและการสังเคราะห์โปรตีน",
+src/lib/cat-data.ts:694:    "Tryptophan": "เป็นสารตั้งต้นของเซโรโทนิน (สารสื่อประสาท) และไนอะซิน",
+src/lib/cat-data.ts:695:    "Valine": "BCAA สำหรับเมแทบอลิซึมของกล้ามเนื้อและการเจริญเติบโต",
+src/lib/cat-data.ts:696:    "Taurine": "สำคัญอย่างยิ่งสำหรับแมว จำเป็นต่อการมองเห็น, การทำงานของหัวใจ, และการสังเคราะห์เกลือน้ำดี",
+src/lib/cat-data.ts:697:    "Linoleic acid (ω-6)": "กรดไขมันโอเมก้า-6 ที่จำเป็นต่อสุขภาพผิวหนัง/ขนและการอักเสบ",
+src/lib/cat-data.ts:698:    "Arachidonic acid (ω-6)": "สำคัญอย่างยิ่งสำหรับแมว เป็นกรดไขมันโอเมก้า-6 ที่จำเป็นต่อการอักเสบ, การสืบพันธุ์, และสุขภาพผิวหนัง",
+src/lib/cat-data.ts:699:    "Alpha-linolenic acid (ω-3)": "กรดไขมันโอเมก้า-3, เป็นสารตั้งต้นของ EPA และ DHA",
+src/lib/cat-data.ts:700:    "EPA+DHA (ω-3)": "กรดไขมันโอเมก้า-3 ที่มีคุณสมบัติต้านการอักเสบ, สนับสนุนสุขภาพสมองและดวงตา",
+src/lib/cat-data.ts:701:    "Calcium": "จำเป็นสำหรับโครงสร้างกระดูก, การทำงานของกล้ามเนื้อ, และการส่งกระแสประสาท",
+src/lib/cat-data.ts:702:    "Phosphorus": "เป็นส่วนประกอบของกระดูก, ฟัน, และเยื่อหุ้มเซลล์ (ATP, DNA) ระดับที่สูงเป็นอันตรายต่อสุขภาพไต",
+src/lib/cat-data.ts:703:    "Potassium": "อิเล็กโทรไลต์สำหรับการทำงานของเส้นประสาท, การหดตัวของกล้ามเนื้อ, และสมดุลของเหลว",
+src/lib/cat-data.ts:704:    "Sodium": "อิเล็กโทรไลต์สำหรับสมดุลของเหลวและการทำงานของเส้นประสาท",
+src/lib/cat-data.ts:705:    "Chloride": "อิเล็กโทรไลต์, ทำงานร่วมกับโซเดียมเพื่อรักษาสมดุลของเหลว",
+src/lib/cat-data.ts:706:    "Magnesium": "เกี่ยวข้องกับการทำงานของกล้ามเนื้อและเส้นประสาท ส่วนเกินอาจทำให้เกิดผลึกสตรูไวท์",
+src/lib/cat-data.ts:707:    "Iron": "ส่วนประกอบของฮีโมโกลบิน, จำเป็นสำหรับการขนส่งออกซิเจน",
+src/lib/cat-data.ts:708:    "Copper": "จำเป็นสำหรับการสร้างเซลล์เม็ดเลือดแดง, เนื้อเยื่อเกี่ยวพัน, และเมแทบอลิซึมของเหล็ก",
+src/lib/cat-data.ts:709:    "Manganese": "เกี่ยวข้องกับการสร้างกระดูกและเมแทบอลิซึม",
+src/lib/cat-data.ts:710:    "Zinc": "จำเป็นสำหรับการทำงานของภูมิคุ้มกัน, สุขภาพผิวหนัง, และการทำงานของเอนไซม์",
+src/lib/cat-data.ts:711:    "Iodine": "จำเป็นสำหรับการสังเคราะห์ฮอร์โมนไทรอยด์",
+src/lib/cat-data.ts:712:    "Selenium": "สารต้านอนุมูลอิสระ, ทำงานร่วมกับวิตามินอีเพื่อปกป้องเซลล์",
+src/lib/cat-data.ts:713:    "Vitamin A": "สำคัญอย่างยิ่งสำหรับแมว (ในรูปสำเร็จ) จำเป็นต่อการมองเห็น, การทำงานของภูมิคุ้มกัน, และการเจริญเติบโต",
+src/lib/cat-data.ts:714:    "Vitamin D": "ควบคุมสมดุลแคลเซียมและฟอสฟอรัส, จำเป็นสำหรับสุขภาพกระดูก",
+src/lib/cat-data.ts:715:    "Vitamin E": "สารต้านอนุมูลอิสระหลักที่ละลายในไขมัน, ปกป้องเยื่อหุ้มเซลล์",
+src/lib/cat-data.ts:716:    "Vitamin K": "จำเป็นสำหรับการแข็งตัวของเลือด",
+src/lib/cat-data.ts:717:    "Thiamine": "วิตามินบี 1, จำเป็นสำหรับเมแทบอลิซึมของคาร์โบไฮเดรต ถูกทำลายด้วยความร้อนสูงและเอนไซม์ไทอะมิเนสในปลาดิบ",
+src/lib/cat-data.ts:718:    "Riboflavin": "วิตามินบี 2, เกี่ยวข้องกับเมแทบอลิซึมพลังงาน",
+src/lib/cat-data.ts:719:    "Pantothenic acid": "วิตามินบี 5, เกี่ยวข้องกับเมแทบอลิซึมพลังงาน",
+src/lib/cat-data.ts:720:    "Niacin": "วิตามินบี 3, สำคัญอย่างยิ่งต่อเมแทบอลิซึมพลังงาน",
+src/lib/cat-data.ts:721:    "Pyridoxine": "วิตามินบี 6, เกี่ยวข้องกับเมแทบอลิซึมของกรดอะมิโน",
+src/lib/cat-data.ts:722:    "Folate": "กรดโฟลิก, สำคัญต่อการสังเคราะห์ DNA และการเจริญเติบโตของเซลล์",
+src/lib/cat-data.ts:723:    "Biotin": "เกี่ยวข้องกับเมแทบอลิซึมของกรดไขมันและกรดอะมิโน",
+src/lib/cat-data.ts:724:    "Cobalamin": "วิตามินบี 12, จำเป็นสำหรับการทำงานของเส้นประสาทและการสร้างเซลล์เม็ดเลือดแดง",
+src/lib/cat-data.ts:725:    "Choline": "สนับสนุนการทำงานของสมองและตับ"
+src/app/actions.ts:22:1. DO NOT introduce yourself in every response. You only need to introduce yourself as "Dr. Felini ผู้เชี่ยวชาญด้านโภชนาการอาหารแมว" if it's the very first greeting. Otherwise, just answer the question directly and naturally.
+src/app/actions.ts:27:   - ขั้นตอนที่ 1 การตั้งค่าการคำนวณ: เริ่มต้นด้วยการกรอกข้อมูลพื้นฐานของแมว เช่น ช่วงชีวิต (Life Stage), น้ำหนักตัว, ระดับกิจกรรม และเลือกหน่วยแสดงผล เพื่อให้แอปคำนวณพลังงานที่ต้องการต่อวัน (RER/MER) ได้อย่างถูกต้อง
+src/app/actions.ts:28:   - ขั้นตอนที่ 2 ส่วนผสมสูตร: เพิ่มวัตถุดิบจากฐานข้อมูลและปรับปริมาณ (กรัม) ตามต้องการ
+src/app/actions.ts:29:   - ขั้นตอนที่ 3 ผลการวิเคราะห์สารอาหาร: ตรวจสอบผลการวิเคราะห์ว่าสูตรอาหารผ่านเกณฑ์มาตรฐาน AAFCO และ FEDIAF หรือไม่ และดูว่ามีสารอาหารใดขาดหายไป
+src/app/actions.ts:30:   - ขั้นตอนที่ 4 Export Report: สามารถส่งออกรายงานสูตรอาหารเพื่อนำไปใช้งานต่อได้
+src/app/page.tsx:73:      name: "วัตถุดิบใหม่ (กำหนดเอง)", 
+src/app/page.tsx:215:        title: "คัดลอกรายงานไปยังคลิปบอร์ดแล้ว",
+src/app/page.tsx:216:        description: "คุณสามารถนำไปวางในอีเมลหรือแอปพลิเคชันอื่นได้",
+src/app/page.tsx:222:        title: "เกิดข้อผิดพลาด",
+src/app/page.tsx:223:        description: "ไม่สามารถคัดลอกรายงานไปยังคลิปบอร์ดได้",
+src/app/page.tsx:238:              <p className="text-muted-foreground text-sm">สร้างสูตรอาหารแมวตามมาตรฐาน AAFCO &amp; FEDIAF</p>
+src/app/page.tsx:313:              <AlertTitle className="font-semibold">ข้อจำกัดความรับผิดชอบ (Disclaimer)</AlertTitle>
+src/app/page.tsx:315:                  แอพพลิเคชันนี้เป็นเครื่องมือช่วยคำนวณเบื้องต้นเท่านั้น <strong>ไม่ใช่คำแนะนำทางการแพทย์</strong> การสร้างสูตรอาหารควรได้รับคำปรึกษาจาก<strong>สัตวแพทย์</strong>หรือ<strong>นักโภชนาการสัตว์</strong> โดยเฉพาะสำหรับแมวที่มีปัญหาสุขภาพ, ลูกแมว, หรือการผลิตเชิงพาณิชย์
